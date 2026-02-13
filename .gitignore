@@ -3,3 +3,4 @@ dist/
 *.js.map
 .DS_Store
 N8N_App_Requirements.md
+.claude

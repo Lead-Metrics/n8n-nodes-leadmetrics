@@ -1,9 +1,11 @@
 {
 	"name": "n8n-nodes-leadmetrics",
 	"version": "0.1.0",
-	"description": "n8n community node for the LeadMetrics API",
+	"description": "n8n community node for LeadMetrics",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-community-node-package",
+		"n8n-nodes", 
+		"n8n"
 	],
 	"license": "MIT",
 	"main": "dist/nodes/LeadMetrics/LeadMetrics.node.js",
